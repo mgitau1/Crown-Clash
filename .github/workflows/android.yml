@@ -16,7 +16,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Extract Crown Clash project
-        run: unzip -q CrownClash_GitHub_Ready.zip -d .
+        run: unzip -oq CrownClash_GitHub_Ready.zip -d .
 
       - name: Set up Java 17
         uses: actions/setup-java@v4
