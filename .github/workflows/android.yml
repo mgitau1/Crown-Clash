@@ -36,7 +36,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Build Crown Clash
-        run: gradle --no-daemon -p CrownClash_GitHub_Ready assembleDebug
+        run: gradle --no-daemon assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
